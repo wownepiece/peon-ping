@@ -5,28 +5,31 @@
     "greeting": {
       "sounds": [
         { "file": "BattlecruiserOperational.mp3", "line": "Battlecruiser operational" },
-        { "file": "AllCrewsReporting.mp3", "line": "All crews reporting" },
-        { "file": "ShieldsUp.mp3", "line": "Shields up" }
+        { "file": "AllCrewsReporting.mp3", "line": "All crews reporting" }
       ]
     },
     "acknowledge": {
       "sounds": [
         { "file": "MakeItHappen.mp3", "line": "Make it happen" },
-        { "file": "SetACourse.mp3", "line": "Set a course" },
         { "file": "Engage.mp3", "line": "Engage" }
       ]
     },
     "complete": {
       "sounds": [
-        { "file": "HailingFrequenciesOpen.mp3", "line": "Hailing frequencies open" },
-        { "file": "ReceivingTransmission.mp3", "line": "Receiving transmission" },
-        { "file": "GoodDayCommander.mp3", "line": "Good day, Commander" }
+        { "file": "GoodDayCommander.mp3", "line": "Good day, Commander" },
+        { "file": "HailingFrequenciesOpen.mp3", "line": "Hailing frequencies open" }
+      ]
+    },
+    "error": {
+      "sounds": [
+        { "file": "ShieldsUp.mp3", "line": "Shields up" }
       ]
     },
     "permission": {
       "sounds": [
         { "file": "IdentifyYourself.mp3", "line": "Identify yourself" },
-        { "file": "ReceivingTransmission.mp3", "line": "Receiving transmission" }
+        { "file": "ReceivingTransmission.mp3", "line": "Receiving transmission" },
+        { "file": "SetACourse.mp3", "line": "Set a course" }
       ]
     },
     "annoyed": {

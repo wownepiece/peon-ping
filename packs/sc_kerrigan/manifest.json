@@ -11,14 +11,13 @@
     "acknowledge": {
       "sounds": [
         { "file": "IGotcha.mp3", "line": "I gotcha" },
-        { "file": "ThinkingSameThing.mp3", "line": "Thinking the same thing" },
-        { "file": "BeAPleasure.mp3", "line": "It'd be a pleasure" },
-        { "file": "IReadYou.mp3", "line": "I read you" }
+        { "file": "IReadYou.mp3", "line": "I read you" },
+        { "file": "ThinkingSameThing.mp3", "line": "Thinking the same thing" }
       ]
     },
     "complete": {
       "sounds": [
-        { "file": "ImReady.mp3", "line": "I'm ready" },
+        { "file": "BeAPleasure.mp3", "line": "It'd be a pleasure" },
         { "file": "WaitingOnYou.mp3", "line": "I'm waiting on you" }
       ]
     },
@@ -30,8 +29,7 @@
     },
     "permission": {
       "sounds": [
-        { "file": "WhatNow.mp3", "line": "What now?" },
-        { "file": "WaitingOnYou.mp3", "line": "I'm waiting on you" }
+        { "file": "WhatNow.mp3", "line": "What now?" }
       ]
     },
     "annoyed": {

@@ -1,85 +1,46 @@
 {
   "name": "sc_zealot",
   "display_name": "StarCraft Zealot",
+  "protoss_translations": {
+    "Aiur": "Protoss homeworld",
+    "Adun": "Legendary Protoss warrior-leader, revered as savior",
+    "Khas": "Ancient Protoss philosopher who united the tribes via the Khala",
+    "Gau gura": "All for the cause!",
+    "Issah tu": "I obey! / Command me!",
+    "Gee house": "By your will!"
+  },
   "categories": {
     "greeting": {
       "sounds": [
-        {
-          "file": "my_life_for_aiur.mp3",
-          "line": "My life for Aiur!"
-        },
-        {
-          "file": "i_long_for_combat.mp3",
-          "line": "I long for combat!"
-        },
-        {
-          "file": "what_battle_calls.mp3",
-          "line": "What now calls?"
-        }
+        { "file": "my_life_for_aiur.mp3", "line": "My life for Aiur!", "meaning": "Dedication to the Protoss homeworld" },
+        { "file": "i_long_for_combat.mp3", "line": "I long for combat!" }
       ]
     },
     "acknowledge": {
       "sounds": [
-        {
-          "file": "gau_gurah.mp3",
-          "line": "Gau gura!"
-        },
-        {
-          "file": "khas_i_serve.mp3",
-          "line": "Thus I serve!"
-        },
-        {
-          "file": "honor_guide_me.mp3",
-          "line": "Honor guide me!"
-        },
-        {
-          "file": "for_adun.mp3",
-          "line": "For Adun!"
-        }
+        { "file": "for_adun.mp3", "line": "For Adun!", "meaning": "Oath to the legendary Protoss warrior-leader" },
+        { "file": "issah_tu.mp3", "line": "Issah tu!", "meaning": "I obey! / Command me!" }
       ]
     },
     "complete": {
       "sounds": [
-        {
-          "file": "my_life_for_aiur.mp3",
-          "line": "My life for Aiur!"
-        },
-        {
-          "file": "what_battle_calls.mp3",
-          "line": "What now calls?"
-        },
-        {
-          "file": "issah_tu.mp3",
-          "line": "Issah tu!"
-        }
+        { "file": "honor_guide_me.mp3", "line": "Honor guide me!" },
+        { "file": "gau_gurah.mp3", "line": "Gau gura!", "meaning": "All for the cause!" }
+      ]
+    },
+    "error": {
+      "sounds": [
+        { "file": "what_battle_calls.mp3", "line": "What now calls?" }
       ]
     },
     "permission": {
       "sounds": [
-        {
-          "file": "what_battle_calls.mp3",
-          "line": "What now calls?"
-        },
-        {
-          "file": "issah_tu.mp3",
-          "line": "Issah tu!"
-        },
-        {
-          "file": "gee_house.mp3",
-          "line": "Gee house!"
-        }
+        { "file": "gee_house.mp3", "line": "Gee house!", "meaning": "By your will!" }
       ]
     },
     "annoyed": {
       "sounds": [
-        {
-          "file": "i_long_for_combat.mp3",
-          "line": "I long for combat!"
-        },
-        {
-          "file": "for_adun.mp3",
-          "line": "For Adun!"
-        }
+        { "file": "khas_i_serve.mp3", "line": "Thus I serve!" }
       ]
     }
   }

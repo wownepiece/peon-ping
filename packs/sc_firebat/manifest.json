@@ -4,78 +4,35 @@
   "categories": {
     "greeting": {
       "sounds": [
-        {
-          "file": "need_a_light.mp3",
-          "line": "Need a light?"
-        },
-        {
-          "file": "fire_it_up.mp3",
-          "line": "Fire it up!"
-        }
+        { "file": "need_a_light.mp3", "line": "Need a light?" },
+        { "file": "fire_it_up.mp3", "line": "Fire it up!" }
       ]
     },
     "acknowledge": {
       "sounds": [
-        {
-          "file": "lets_burn.mp3",
-          "line": "Let's burn!"
-        },
-        {
-          "file": "slammin.mp3",
-          "line": "Slammin'!"
-        },
-        {
-          "file": "yes.mp3",
-          "line": "Yes!"
-        },
-        {
-          "file": "you_got_it.mp3",
-          "line": "You got it"
-        },
-        {
-          "file": "naturally.mp3",
-          "line": "Naturally"
-        }
+        { "file": "you_got_it.mp3", "line": "You got it" },
+        { "file": "naturally.mp3", "line": "Naturally" },
+        { "file": "yes.mp3", "line": "Yes!" }
       ]
     },
     "complete": {
       "sounds": [
-        {
-          "file": "need_a_light.mp3",
-          "line": "Need a light?"
-        },
-        {
-          "file": "fire_it_up.mp3",
-          "line": "Fire it up!"
-        },
-        {
-          "file": "you_got_it.mp3",
-          "line": "You got it"
-        }
+        { "file": "slammin.mp3", "line": "Slammin'!" }
+      ]
+    },
+    "error": {
+      "sounds": [
+        { "file": "you_got_my_attention.mp3", "line": "You got my attention" }
       ]
     },
     "permission": {
       "sounds": [
-        {
-          "file": "wanna_turn_up_the_heat.mp3",
-          "line": "Wanna turn up the heat?"
-        },
-        {
-          "file": "you_got_my_attention.mp3",
-          "line": "You got my attention"
-        }
+        { "file": "wanna_turn_up_the_heat.mp3", "line": "Wanna turn up the heat?" }
       ]
     },
     "annoyed": {
       "sounds": [
-        {
-          "file": "wanna_turn_up_the_heat.mp3",
-          "line": "Wanna turn up the heat?"
-        },
-        {
-          "file": "lets_burn.mp3",
-          "line": "Let's burn!"
-        }
+        { "file": "lets_burn.mp3", "line": "Let's burn!" }
       ]
     }
   }

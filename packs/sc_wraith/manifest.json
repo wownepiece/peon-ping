@@ -4,82 +4,35 @@
   "categories": {
     "greeting": {
       "sounds": [
-        {
-          "file": "awaiting_launch_orders.mp3",
-          "line": "Wraith awaiting launch orders"
-        },
-        {
-          "file": "reporting_in.mp3",
-          "line": "Reporting in"
-        }
+        { "file": "awaiting_launch_orders.mp3", "line": "Wraith awaiting launch orders" },
+        { "file": "reporting_in.mp3", "line": "Reporting in" }
       ]
     },
     "acknowledge": {
       "sounds": [
-        {
-          "file": "roger.mp3",
-          "line": "Roger"
-        },
-        {
-          "file": "coordinates_received.mp3",
-          "line": "Coordinates received"
-        },
-        {
-          "file": "attack_formation.mp3",
-          "line": "Attack formation!"
-        },
-        {
-          "file": "vector_locked_in.mp3",
-          "line": "Vector locked in"
-        }
+        { "file": "roger.mp3", "line": "Roger" },
+        { "file": "coordinates_received.mp3", "line": "Coordinates received" }
       ]
     },
     "complete": {
       "sounds": [
-        {
-          "file": "awaiting_launch_orders.mp3",
-          "line": "Wraith awaiting launch orders"
-        },
-        {
-          "file": "go_ahead_commander.mp3",
-          "line": "Go ahead, Commander"
-        },
-        {
-          "file": "standing_by.mp3",
-          "line": "Standing by"
-        },
-        {
-          "file": "transmit_coordinates.mp3",
-          "line": "Transmit coordinates"
-        }
+        { "file": "standing_by.mp3", "line": "Standing by" }
+      ]
+    },
+    "error": {
+      "sounds": [
+        { "file": "transmit_coordinates.mp3", "line": "Transmit coordinates" }
       ]
     },
     "permission": {
       "sounds": [
-        {
-          "file": "go_ahead_commander.mp3",
-          "line": "Go ahead, Commander"
-        },
-        {
-          "file": "transmit_coordinates.mp3",
-          "line": "Transmit coordinates"
-        },
-        {
-          "file": "standing_by.mp3",
-          "line": "Standing by"
-        }
+        { "file": "go_ahead_commander.mp3", "line": "Go ahead, Commander" }
       ]
     },
     "annoyed": {
       "sounds": [
-        {
-          "file": "attack_formation.mp3",
-          "line": "Attack formation!"
-        },
-        {
-          "file": "vector_locked_in.mp3",
-          "line": "Vector locked in"
-        }
+        { "file": "attack_formation.mp3", "line": "Attack formation!" },
+        { "file": "vector_locked_in.mp3", "line": "Vector locked in" }
       ]
     }
   }

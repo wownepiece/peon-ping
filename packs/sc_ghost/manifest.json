@@ -4,7 +4,8 @@
   "categories": {
     "greeting": {
       "sounds": [
-        { "file": "call_for_an_exterminator.mp3", "line": "Somebody call for an exterminator?" }
+        { "file": "call_for_an_exterminator.mp3", "line": "Somebody call for an exterminator?" },
+        { "file": "ghost_reporting.mp3", "line": "Ghost reporting" }
       ]
     },
     "acknowledge": {
@@ -14,7 +15,8 @@
     },
     "complete": {
       "sounds": [
-        { "file": "finally.mp3", "line": "Finally!" }
+        { "file": "finally.mp3", "line": "Finally!" },
+        { "file": "im_gone.mp3", "line": "I'm gone" }
       ]
     },
     "error": {
