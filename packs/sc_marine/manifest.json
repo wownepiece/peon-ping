@@ -1,0 +1,74 @@
+{
+  "name": "sc_marine",
+  "display_name": "StarCraft Marine",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "jacked_up_and_good_to_go.mp3",
+          "line": "Jacked up and good to go"
+        },
+        {
+          "file": "gimme_something_to_shoot.mp3",
+          "line": "Gimme something to shoot"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "go_go_go.mp3",
+          "line": "Go, go, go!"
+        },
+        {
+          "file": "rock_and_roll.mp3",
+          "line": "Rock 'n' roll!"
+        },
+        {
+          "file": "outstanding.mp3",
+          "line": "Outstanding!"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "go_go_go.mp3",
+          "line": "Go, go, go!"
+        },
+        {
+          "file": "outstanding.mp3",
+          "line": "Outstanding!"
+        },
+        {
+          "file": "jacked_up_and_good_to_go.mp3",
+          "line": "Jacked up and good to go"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "gimme_something_to_shoot.mp3",
+          "line": "Gimme something to shoot"
+        },
+        {
+          "file": "jacked_up_and_good_to_go.mp3",
+          "line": "Jacked up and good to go"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "you_wanna_piece_of_me_boy.mp3",
+          "line": "You wanna piece of me, boy?"
+        },
+        {
+          "file": "ah_thats_the_stuff.mp3",
+          "line": "Ahh, that's the stuff!"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "name": "sc_dragoon",
+  "display_name": "StarCraft Dragoon",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "i_have_returned.mp3",
+          "line": "I have returned"
+        },
+        {
+          "file": "i_am_needed.mp3",
+          "line": "I am needed"
+        },
+        {
+          "file": "make_use_of_me.mp3",
+          "line": "Make use of me"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "confirmed.mp3",
+          "line": "Confirmed"
+        },
+        {
+          "file": "initiating.mp3",
+          "line": "Initiating"
+        },
+        {
+          "file": "commencing.mp3",
+          "line": "Commencing"
+        },
+        {
+          "file": "for_vengeance.mp3",
+          "line": "For vengeance!"
+        },
+        {
+          "file": "lok_pii.mp3",
+          "line": "Lok tide"
+        },
+        {
+          "file": "nagat_zuul.mp3",
+          "line": "Nagat zuul"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "i_have_returned.mp3",
+          "line": "I have returned"
+        },
+        {
+          "file": "receiving.mp3",
+          "line": "Receiving"
+        },
+        {
+          "file": "awaiting_instructions.mp3",
+          "line": "Awaiting instructions"
+        },
+        {
+          "file": "input_command.mp3",
+          "line": "Input command"
+        },
+        {
+          "file": "transmit.mp3",
+          "line": "Transmit"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "input_command.mp3",
+          "line": "Input command"
+        },
+        {
+          "file": "awaiting_instructions.mp3",
+          "line": "Awaiting instructions"
+        },
+        {
+          "file": "transmit.mp3",
+          "line": "Transmit"
+        },
+        {
+          "file": "receiving.mp3",
+          "line": "Receiving"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "za_khaladas.mp3",
+          "line": "Za khaladas!"
+        },
+        {
+          "file": "galahoslos.mp3",
+          "line": "Galahoslos"
+        },
+        {
+          "file": "metonah.mp3",
+          "line": "Metonah"
+        }
+      ]
+    }
+  }
+}

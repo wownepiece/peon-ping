@@ -1,0 +1,82 @@
+{
+  "name": "sc_goliath",
+  "display_name": "StarCraft Goliath",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "online.mp3",
+          "line": "Goliath online"
+        },
+        {
+          "file": "comm_link_online.mp3",
+          "line": "Comm link online"
+        },
+        {
+          "file": "systems_functional.mp3",
+          "line": "Systems functional"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "confirmed.mp3",
+          "line": "Confirmed"
+        },
+        {
+          "file": "acknowledged_h_q.mp3",
+          "line": "Acknowledged, HQ"
+        },
+        {
+          "file": "nav_comm_locked.mp3",
+          "line": "Nav comm locked"
+        },
+        {
+          "file": "target_designated.mp3",
+          "line": "Target designated"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "online.mp3",
+          "line": "Goliath online"
+        },
+        {
+          "file": "channel_open.mp3",
+          "line": "Channel open"
+        },
+        {
+          "file": "go_ahead_taccom.mp3",
+          "line": "Go ahead, TACCOM"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "go_ahead_taccom.mp3",
+          "line": "Go ahead, TACCOM"
+        },
+        {
+          "file": "channel_open.mp3",
+          "line": "Channel open"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "target_designated.mp3",
+          "line": "Target designated"
+        },
+        {
+          "file": "nav_comm_locked.mp3",
+          "line": "Nav comm locked"
+        }
+      ]
+    }
+  }
+}

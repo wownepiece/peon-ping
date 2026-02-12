@@ -1,0 +1,86 @@
+{
+  "name": "sc_zealot",
+  "display_name": "StarCraft Zealot",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "my_life_for_aiur.mp3",
+          "line": "My life for Aiur!"
+        },
+        {
+          "file": "i_long_for_combat.mp3",
+          "line": "I long for combat!"
+        },
+        {
+          "file": "what_battle_calls.mp3",
+          "line": "What now calls?"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "gau_gurah.mp3",
+          "line": "Gau gura!"
+        },
+        {
+          "file": "khas_i_serve.mp3",
+          "line": "Thus I serve!"
+        },
+        {
+          "file": "honor_guide_me.mp3",
+          "line": "Honor guide me!"
+        },
+        {
+          "file": "for_adun.mp3",
+          "line": "For Adun!"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "my_life_for_aiur.mp3",
+          "line": "My life for Aiur!"
+        },
+        {
+          "file": "what_battle_calls.mp3",
+          "line": "What now calls?"
+        },
+        {
+          "file": "issah_tu.mp3",
+          "line": "Issah tu!"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "what_battle_calls.mp3",
+          "line": "What now calls?"
+        },
+        {
+          "file": "issah_tu.mp3",
+          "line": "Issah tu!"
+        },
+        {
+          "file": "gee_house.mp3",
+          "line": "Gee house!"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "i_long_for_combat.mp3",
+          "line": "I long for combat!"
+        },
+        {
+          "file": "for_adun.mp3",
+          "line": "For Adun!"
+        }
+      ]
+    }
+  }
+}

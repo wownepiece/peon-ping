@@ -1,0 +1,78 @@
+{
+  "name": "sc_scv",
+  "display_name": "StarCraft SCV",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "good_to_go_sir.mp3",
+          "line": "SCV good to go, sir"
+        },
+        {
+          "file": "reportin_for_duty.mp3",
+          "line": "Reportin' for duty"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "affirmative.mp3",
+          "line": "Affirmative"
+        },
+        {
+          "file": "roger_that.mp3",
+          "line": "Roger that"
+        },
+        {
+          "file": "right_away_sir.mp3",
+          "line": "Right away, sir"
+        },
+        {
+          "file": "yes_sir.mp3",
+          "line": "Yes sir?"
+        },
+        {
+          "file": "orders_received.mp3",
+          "line": "Orders received"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "good_to_go_sir.mp3",
+          "line": "SCV good to go, sir"
+        },
+        {
+          "file": "reportin_for_duty.mp3",
+          "line": "Reportin' for duty"
+        },
+        {
+          "file": "orders_received.mp3",
+          "line": "Orders received"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "yes_sir.mp3",
+          "line": "Yes sir?"
+        },
+        {
+          "file": "orders_received.mp3",
+          "line": "Orders received"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "affirmative.mp3",
+          "line": "Affirmative"
+        }
+      ]
+    }
+  }
+}

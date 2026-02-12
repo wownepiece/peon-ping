@@ -1,0 +1,82 @@
+{
+  "name": "sc_firebat",
+  "display_name": "StarCraft Firebat",
+  "categories": {
+    "greeting": {
+      "sounds": [
+        {
+          "file": "need_a_light.mp3",
+          "line": "Need a light?"
+        },
+        {
+          "file": "fire_it_up.mp3",
+          "line": "Fire it up!"
+        }
+      ]
+    },
+    "acknowledge": {
+      "sounds": [
+        {
+          "file": "lets_burn.mp3",
+          "line": "Let's burn!"
+        },
+        {
+          "file": "slammin.mp3",
+          "line": "Slammin'!"
+        },
+        {
+          "file": "yes.mp3",
+          "line": "Yes!"
+        },
+        {
+          "file": "you_got_it.mp3",
+          "line": "You got it"
+        },
+        {
+          "file": "naturally.mp3",
+          "line": "Naturally"
+        }
+      ]
+    },
+    "complete": {
+      "sounds": [
+        {
+          "file": "need_a_light.mp3",
+          "line": "Need a light?"
+        },
+        {
+          "file": "fire_it_up.mp3",
+          "line": "Fire it up!"
+        },
+        {
+          "file": "you_got_it.mp3",
+          "line": "You got it"
+        }
+      ]
+    },
+    "permission": {
+      "sounds": [
+        {
+          "file": "wanna_turn_up_the_heat.mp3",
+          "line": "Wanna turn up the heat?"
+        },
+        {
+          "file": "you_got_my_attention.mp3",
+          "line": "You got my attention"
+        }
+      ]
+    },
+    "annoyed": {
+      "sounds": [
+        {
+          "file": "wanna_turn_up_the_heat.mp3",
+          "line": "Wanna turn up the heat?"
+        },
+        {
+          "file": "lets_burn.mp3",
+          "line": "Let's burn!"
+        }
+      ]
+    }
+  }
+}
