@@ -219,19 +219,74 @@ print(f'peon-ping: switched to {pack_arg} ({display})')
 " || exit 1
     fi
     exit 0 ;;
+  --session-pack)
+    SESSION_PACK="${2:-}"
+    python3 -c "
+import json, os, sys, glob
+
+state_file = '$STATE'
+config_path = '$CONFIG'
+peon_dir = '$PEON_DIR'
+pack_arg = '$SESSION_PACK'
+
+# Load state
+try:
+    state = json.load(open(state_file))
+except:
+    state = {}
+
+# Find current session (most recent prompt timestamp)
+pts = state.get('prompt_timestamps', {})
+if not pts:
+    print('Error: no active session found (send a prompt first)', file=sys.stderr)
+    sys.exit(1)
+current_sid = max(pts.keys(), key=lambda k: max(pts[k]) if pts[k] else 0)
+
+# Validate pack
+packs_dir = os.path.join(peon_dir, 'packs')
+names = sorted([
+    os.path.basename(os.path.dirname(m))
+    for m in glob.glob(os.path.join(packs_dir, '*/manifest.json'))
+])
+
+if not pack_arg:
+    # Show current session pack
+    sp = state.get('session_packs', {})
+    current_pack = sp.get(current_sid, '(rotation default)')
+    print(f'Session {current_sid[:8]}... using: {current_pack}')
+    sys.exit(0)
+
+if pack_arg not in names:
+    print(f'Error: pack \"{pack_arg}\" not found.', file=sys.stderr)
+    print(f'Available: {\", \".join(names)}', file=sys.stderr)
+    sys.exit(1)
+
+# Set session pack
+sp = state.get('session_packs', {})
+sp[current_sid] = pack_arg
+state['session_packs'] = sp
+json.dump(state, open(state_file, 'w'))
+
+mpath = os.path.join(packs_dir, pack_arg, 'manifest.json')
+display = json.load(open(mpath)).get('display_name', pack_arg)
+print(f'peon-ping: session {current_sid[:8]}... now using {pack_arg} ({display})')
+" || exit 1
+    exit 0 ;;
   --help|-h)
     cat <<'HELPEOF'
 Usage: peon <command>
 
 Commands:
-  --pause        Mute sounds
-  --resume       Unmute sounds
-  --toggle       Toggle mute on/off
-  --status       Check if paused or active
-  --packs        List available sound packs
-  --pack <name>  Switch to a specific pack
-  --pack         Cycle to the next pack
-  --help         Show this help
+  --pause              Mute sounds
+  --resume             Unmute sounds
+  --toggle             Toggle mute on/off
+  --status             Check if paused or active
+  --packs              List available sound packs
+  --pack <name>        Switch default pack
+  --pack               Cycle to the next pack
+  --session-pack <name> Override pack for current session only
+  --session-pack       Show current session's pack
+  --help               Show this help
 HELPEOF
     exit 0 ;;
   --*)
