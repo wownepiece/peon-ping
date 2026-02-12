@@ -393,6 +393,7 @@ if category and not cat_enabled.get(category, True):
 
 # --- Pick sound (skip if no category or paused) ---
 sound_file = ''
+sound_line = ''
 if category and not paused:
     pack_dir = os.path.join(peon_dir, 'packs', active_pack)
     try:
@@ -407,6 +408,7 @@ if category and not paused:
             state['last_played'] = last_played
             state_dirty = True
             sound_file = os.path.join(pack_dir, 'sounds', pick['file'])
+            sound_line = pick.get('line', '')
     except:
         pass
 
@@ -426,6 +428,8 @@ print('NOTIFY=' + q(notify))
 print('NOTIFY_COLOR=' + q(notify_color))
 print('MSG=' + q(msg))
 print('SOUND_FILE=' + q(sound_file))
+print('SOUND_LINE=' + q(sound_line))
+print('SESSION_ID=' + q(session_id))
 " <<< "$INPUT" 2>/dev/null)"
 
 # If Python signalled early exit (disabled, agent, unknown event), bail out
@@ -479,9 +483,12 @@ if [ -n "$TITLE" ]; then
   printf '\033]0;%s\007' "$TITLE"
 fi
 
-# --- Play sound ---
+# --- Play sound and write quote for display ---
 if [ -n "$SOUND_FILE" ] && [ -f "$SOUND_FILE" ]; then
   play_sound "$SOUND_FILE" "$VOLUME"
+  if [ -n "${SOUND_LINE:-}" ] && [ -n "${SESSION_ID:-}" ]; then
+    printf '%s\t%s' "$(date +%s)" "$SOUND_LINE" > "/tmp/peon-line-${SESSION_ID}.txt" 2>/dev/null || true
+  fi
 fi
 
 # --- Smart notification: only when terminal is NOT frontmost ---
